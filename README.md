@@ -87,7 +87,3 @@ Place the dataset at:
 Pull requests are welcome! Feel free to fork and improve the system.
 
 ---
-
-## 📜 License
-
-MIT License
